@@ -25,17 +25,17 @@ chrono.workspace = true
 uuid.workspace = true
 async-trait.workspace = true
 # Companion: QR-code om te koppelen, aankondiging en opzoeken op het lokale netwerk (mDNS/Bonjour).
-qrcode = { version = "0.14", default-features = false, features = ["svg"] }
-mdns-sd = "0.21"
+qrcode = { version = "0.15", default-features = false, features = ["svg"] }
+mdns-sd = "0.23"
 gethostname = "1"
-if-addrs = "0.15"
+if-addrs = "0.16"
 regex.workspace = true
 tauri-plugin-notification = "2"
 base64 = "0.23"
 percent-encoding = "2"
 dirs.workspace = true
 reqwest.workspace = true
-fancy-regex = "0.20"
+fancy-regex = "0.22"
 url = "2"
 iana-time-zone = "0.1"
 # Screenshots are shrunk and cropped on every platform (games.rs, services/part.rs), mobile included.
@@ -64,7 +64,7 @@ webview2-com = "0.39"
 # Must share windows-core with the `windows` crate below: windows-collections 0.3 pairs with `windows` 0.62, while 0.100
 # is built on windows-core 0.100 and mixes up HSTRING. Move both together, not just one (cpal also pins `windows` 0.62).
 windows-collections = "0.3"
-windows = { version = "0.62", features = [
+windows = { version = "0.101", features = [
   "Foundation",
   "Data_Xml_Dom",
   "Foundation_Collections",
@@ -106,7 +106,7 @@ windows = { version = "0.62", features = [
   "Win32_UI_Shell",
   "Win32_UI_WindowsAndMessaging",
 ] }
-windows-sys = { version = "0.61", features = [
+windows-sys = { version = "0.101", features = [
   "Win32_Foundation",
   "Win32_System_SystemInformation",
   "Win32_System_Threading",
@@ -119,7 +119,7 @@ zbus = "6"
 x11rb = { version = "0.14", features = ["screensaver", "xtest"] }
 # The browser's screenshot (webkit_web_view_get_snapshot); same versions as wry's.
 webkit2gtk = "=2.0.2"
-cairo-rs = "0.18"
+cairo-rs = "0.22"
 
 [target.'cfg(target_os = "macos")'.dependencies]
 keyring = { version = "3", features = ["apple-native"] }
